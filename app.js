@@ -1,0 +1,87 @@
+/* Golden Hour Dramas: product, tour and book data.
+   To add a link, paste it into u:'...'. Items with an empty u show as "Coming soon". */
+{
+const icons={lotus:'<path d="M12 4c-2 3-2 6 0 9 2-3 2-6 0-9zM5 8c0 4 3 6 7 6-1-4-3-6-7-6zm14 0c-4 0-6 2-7 6 4 0 7-2 7-6zM4 17h16M7 20h10"/>',
+  bed:'<path d="M3 18V8M3 14h18v4M21 18v-4a3 3 0 0 0-3-3H10v3"/><circle cx="6.5" cy="11.5" r="1.8"/>',
+  dress:'<path d="M9 3l-1 4 4 2 4-2-1-4M8 7L5 21h14L16 7"/>',
+  eye:'<path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="2.5"/><path d="M10 18l-2 4M14 18c1 2 3 3 5 2"/>',
+  beads:'<circle cx="5" cy="9" r="2"/><circle cx="9" cy="14" r="2"/><circle cx="15" cy="14" r="2"/><circle cx="19" cy="9" r="2"/><circle cx="12" cy="16" r="2"/>',
+  liner:'<path d="M4 17L16 5l3 3L7 20z"/><path d="M16 5l3 3"/>',
+  temple:'<path d="M3 21h18M5 21V10M9 21V10M15 21V10M19 21V10M3 10h18L12 4z"/>',
+  boat:'<path d="M3 16h18l-3 4H6zM12 3v13M12 4l6 9h-6"/>',
+  balloon:'<path d="M12 3a6 6 0 0 0-6 6c0 4 4 7 6 8 2-1 6-4 6-8a6 6 0 0 0-6-6zM10 17l1 3h2l1-3"/>',
+  pyramid:'<path d="M2 20h20L12 4zM12 4v16"/>',
+  palace:'<path d="M3 21h18M5 21v-8h14v8M9 21v-4h6v4M12 3c-2 2-3 3-3 5h6c0-2-1-3-3-5zM5 13c0-2 1-3 2-4M19 13c0-2-1-3-2-4"/>',
+  well:'<path d="M3 5h18M5 9h14M7 13h10M9 17h6M11 21h2"/>',
+  fort:'<path d="M3 21V9h3v2h2V9h3v2h2V9h3v2h2V9h3v12zM10 21v-5h4v5"/>',
+  book:'<path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/>',
+  bag:'<path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/>'
+};
+
+const amazon={
+  sheets:{t:'Egyptian cotton sheets',d:'Sleep like Egyptian royalty',u:'https://link.amazon/B0d6eZ3HL',i:'bed'},
+  horus:{t:'Eye of Horus necklace',d:"Merenet's secret amulet",u:'https://link.amazon/B0j3HpIGE',i:'eye'},
+  dress:{t:'Cream linen maxi dress',d:"Merenet's simple linen look",u:'https://link.amazon/B0dQUNvOx',i:'dress'},
+  carnelian:{t:'Red carnelian bead necklace',d:'The necklace the Vizier gave her',u:'https://link.amazon/B02HbuiYZ',i:'beads'},
+  kohl:{t:'Kohl eyeliner',d:"The Queen's Egyptian eye look",u:'https://link.amazon/B09pZLxVi',i:'liner'},
+  lotus:{t:'Floating lotus candles',d:'The floating lamps from the garden proposal',u:'https://link.amazon/B00AiJYjw',i:'lotus'}
+};
+
+const DATA={
+  /* Shop by episode: newest first on the page */
+  laundress:[
+    {n:1,title:'The Bloodied Robe',items:[amazon.sheets]},
+    {n:2,title:'The Sealed Jar',items:[amazon.horus,amazon.dress]},
+    {n:3,title:'A Woman I Once Knew',items:[amazon.carnelian]},
+    {n:4,title:"The Taster's Cup",items:[amazon.kohl]},
+    {n:5,title:'He Knew',items:[amazon.lotus]}
+  ],
+  /* Gift guide */
+  jewellery:[amazon.horus,amazon.carnelian],
+  home:[amazon.sheets,amazon.lotus],
+  style:[amazon.dress,amazon.kohl],
+  books:[
+    {t:'Nefertiti by Michelle Moran',d:'Royal sisters, power and secrets',u:'',i:'book'},
+    {t:'The Heretic Queen by Michelle Moran',d:'A forgotten princess fights for her place',u:'',i:'book'},
+    {t:'Daughter of Egypt by Marie Benedict',d:'Women hiding who they are, changing history',u:'',i:'book'}
+  ],
+  /* Travel: paste Viator / GetYourGuide / TourRadar links into u */
+  egypt:[
+    {t:'Karnak & Luxor Temple tour',d:'The great temple avenue from Episodes 8 and 9',u:'',i:'temple'},
+    {t:'Valley of the Kings & Hatshepsut Temple',d:'Where the pharaohs were laid to rest',u:'',i:'pyramid'},
+    {t:'Luxor hot-air balloon at sunrise',d:'Thebes at golden hour',u:'',i:'balloon'},
+    {t:'Nile felucca at sunset',d:'The river where Merenet washed the linen',u:'',i:'boat'},
+    {t:'Giza Pyramids & Grand Egyptian Museum',d:'See real royal gold and amulets',u:'',i:'pyramid'},
+    {t:'8-day Egypt tour with Nile cruise',d:'Cairo, Luxor, Aswan and Abu Simbel in one trip',u:'',i:'boat'}
+  ],
+  india:[
+    {t:'Amber Fort, Jaipur',d:'Mirror halls like the swayamvar hall in Second Chance Princess',u:'',i:'fort'},
+    {t:'Chand Baori stepwell',d:'The deep stepwell where secrets are hidden',u:'',i:'well'},
+    {t:'City Palace & Lake Pichola, Udaipur',d:'Royal palaces on the water',u:'',i:'palace'},
+    {t:'Taj Mahal sunrise tour, Agra',d:'The greatest love story in stone',u:'',i:'palace'},
+    {t:'Mehrangarh Fort, Jodhpur',d:'A red fort like the palace of Chandrapur',u:'',i:'fort'},
+    {t:'Golden Triangle tour: Delhi, Agra, Jaipur',d:'India’s royal highlights in one trip',u:'',i:'palace'}
+  ]
+};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inner=(it,cta)=>`<span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[it.i]||icons.bag}</svg></span>
+  <span class="txt"><b>${esc(it.t)}</b><span>${esc(it.d)}</span></span>`;
+const card=(it,cta)=>it.u
+  ? `<a class="item" href="${esc(it.u)}" rel="nofollow sponsored noopener" target="_blank">${inner(it)}<span class="go">${cta} &rarr;</span></a>`
+  : `<div class="item soon">${inner(it)}<span class="go">Coming soon</span></div>`;
+
+document.querySelectorAll('[data-list]').forEach(el=>{
+  const list=DATA[el.dataset.list]||[];
+  el.innerHTML=list.map(it=>card(it,el.dataset.cta||'Shop')).join('');
+});
+document.querySelectorAll('[data-episodes]').forEach(el=>{
+  const eps=(DATA[el.dataset.episodes]||[]).slice().reverse();
+  el.innerHTML=eps.map(e=>`<div class="ep"><h4>Episode ${e.n}</h4><h5>${esc(e.title)}</h5><div class="list">${e.items.map(it=>card(it,'Shop')).join('')}</div></div>`).join('');
+});
+document.querySelectorAll('[data-latest]').forEach(el=>{
+  const eps=DATA[el.dataset.latest]||[];
+  const items=eps.slice().reverse().flatMap(e=>e.items).slice(0,+el.dataset.count||3);
+  el.innerHTML=items.map(it=>card(it,'Shop')).join('');
+});
+}
