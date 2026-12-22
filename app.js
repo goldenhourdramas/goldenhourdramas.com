@@ -32,12 +32,14 @@ const amazon={
   kohl:{t:'Kohl eyeliner',d:"The Queen's Egyptian eye look",u:'https://link.amazon/B09pZLxVi',i:'liner'},
   lotus:{t:'Floating lotus candles',d:'The floating lamps from the garden proposal',u:'https://link.amazon/B00AiJYjw',i:'lotus'},
   lotusPendant:{t:'Gold lotus pendant necklace',d:'The lotus mark only the King’s daughter has',u:'',i:'lotus'},
-  papyrus:{t:'Real papyrus scroll art',d:'The old record that proved who she is',u:'',i:'scroll'},
-  headpiece:{t:'Gold Egyptian headpiece',d:'Merenet’s bridal crown',u:'',i:'crown'},
-  veil:{t:'Long ivory wedding veil',d:'The veil she lifted in front of all Thebes',u:'',i:'veil'},
-  ring:{t:'Gold ring with a red stone',d:'The priest’s ring that gave the Queen away',u:'',i:'ring'},
-  incense:{t:'Frankincense & myrrh incense',d:'The temple smoke from the Oracle',u:'',i:'smoke'},
-  oilLamp:{t:'Clay oil lamp',d:'Warm lamplight for a palace evening',u:'',i:'lamp'}
+  journal:{t:'Vintage leather journal',d:'Keep your secrets like the old royal record',u:'',i:'book'},
+  hairClips:{t:'Gold & pearl hair clips',d:'A bridal touch from The Veil',u:'',i:'crown'},
+  bodyOil:{t:'Golden shimmer body oil',d:'The bride’s golden glow',u:'',i:'liner'},
+  rings:{t:'Gold stacking rings set',d:'Inspired by the priest’s ring',u:'',i:'ring'},
+  diffuser:{t:'Essential oil diffuser',d:'Fill your home with temple scents',u:'',i:'smoke'},
+  candles:{t:'Flameless LED candles',d:'Palace lamplight, safe at home',u:'',i:'lamp'},
+  pillowcase:{t:'Silk satin pillowcase',d:'Sleep like a princess',u:'',i:'bed'},
+  jewelCase:{t:'Travel jewellery case',d:'Keep your royal jewels safe on the road',u:'',i:'bag'}
 };
 
 const DATA={
@@ -49,14 +51,14 @@ const DATA={
     {n:4,title:"The Taster's Cup",items:[amazon.kohl]},
     {n:5,title:'He Knew',items:[amazon.lotus]},
     {n:6,title:'The Birthmark',items:[amazon.lotusPendant]},
-    {n:7,title:'The Trade',items:[amazon.papyrus]},
-    {n:8,title:'The Veil',items:[amazon.headpiece,amazon.veil]},
-    {n:9,title:'The Oracle',items:[amazon.ring,amazon.incense]}
+    {n:7,title:'The Trade',items:[amazon.journal]},
+    {n:8,title:'The Veil',items:[amazon.hairClips,amazon.bodyOil]},
+    {n:9,title:'The Oracle',items:[amazon.rings,amazon.diffuser]}
   ],
   /* Gift guide */
-  jewellery:[amazon.horus,amazon.carnelian,amazon.lotusPendant,amazon.ring],
-  home:[amazon.sheets,amazon.lotus,amazon.incense,amazon.oilLamp,amazon.papyrus],
-  style:[amazon.dress,amazon.kohl,amazon.headpiece,amazon.veil],
+  jewellery:[amazon.horus,amazon.carnelian,amazon.lotusPendant,amazon.rings,amazon.jewelCase],
+  home:[amazon.sheets,amazon.pillowcase,amazon.lotus,amazon.candles,amazon.diffuser],
+  style:[amazon.dress,amazon.kohl,amazon.bodyOil,amazon.hairClips,amazon.journal],
   books:[
     {t:'Nefertiti by Michelle Moran',d:'Royal sisters, power and secrets',u:'',i:'book'},
     {t:'The Heretic Queen by Michelle Moran',d:'A forgotten princess fights for her place',u:'',i:'book'},
