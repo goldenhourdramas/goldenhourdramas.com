@@ -15,7 +15,13 @@ const icons={lotus:'<path d="M12 4c-2 3-2 6 0 9 2-3 2-6 0-9zM5 8c0 4 3 6 7 6-1-4
   well:'<path d="M3 5h18M5 9h14M7 13h10M9 17h6M11 21h2"/>',
   fort:'<path d="M3 21V9h3v2h2V9h3v2h2V9h3v2h2V9h3v12zM10 21v-5h4v5"/>',
   book:'<path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h7z"/>',
-  bag:'<path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/>'
+  bag:'<path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/>',
+  ring:'<circle cx="12" cy="15" r="6"/><path d="M9 6l3-3 3 3-3 3z"/>',
+  crown:'<path d="M3 18h18M4 18L3 7l5 5 4-7 4 7 5-5-1 11"/>',
+  scroll:'<path d="M6 4h11a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M6 4a2 2 0 0 0-2 2v1h3M9 9h7M9 13h7"/>',
+  veil:'<path d="M12 3c-4 0-6 3-6 6v12h12V9c0-3-2-6-6-6zM9 8c1 1 5 1 6 0"/>',
+  smoke:'<path d="M8 21h8M10 21v-4h4v4M12 17c-2-2 2-4 0-6s2-4 0-7"/>',
+  lamp:'<path d="M3 15c3 3 9 3 13 0h3l2-2h-5c-4-2-9-2-13 2zM6 12c0-2 1-3 2-4 0 1 1 2 1 3"/>'
 };
 
 const amazon={
@@ -24,7 +30,14 @@ const amazon={
   dress:{t:'Cream linen maxi dress',d:"Merenet's simple linen look",u:'https://link.amazon/B0dQUNvOx',i:'dress'},
   carnelian:{t:'Red carnelian bead necklace',d:'The necklace the Vizier gave her',u:'https://link.amazon/B02HbuiYZ',i:'beads'},
   kohl:{t:'Kohl eyeliner',d:"The Queen's Egyptian eye look",u:'https://link.amazon/B09pZLxVi',i:'liner'},
-  lotus:{t:'Floating lotus candles',d:'The floating lamps from the garden proposal',u:'https://link.amazon/B00AiJYjw',i:'lotus'}
+  lotus:{t:'Floating lotus candles',d:'The floating lamps from the garden proposal',u:'https://link.amazon/B00AiJYjw',i:'lotus'},
+  lotusPendant:{t:'Gold lotus pendant necklace',d:'The lotus mark only the King’s daughter has',u:'',i:'lotus'},
+  papyrus:{t:'Real papyrus scroll art',d:'The old record that proved who she is',u:'',i:'scroll'},
+  headpiece:{t:'Gold Egyptian headpiece',d:'Merenet’s bridal crown',u:'',i:'crown'},
+  veil:{t:'Long ivory wedding veil',d:'The veil she lifted in front of all Thebes',u:'',i:'veil'},
+  ring:{t:'Gold ring with a red stone',d:'The priest’s ring that gave the Queen away',u:'',i:'ring'},
+  incense:{t:'Frankincense & myrrh incense',d:'The temple smoke from the Oracle',u:'',i:'smoke'},
+  oilLamp:{t:'Clay oil lamp',d:'Warm lamplight for a palace evening',u:'',i:'lamp'}
 };
 
 const DATA={
@@ -34,12 +47,16 @@ const DATA={
     {n:2,title:'The Sealed Jar',items:[amazon.horus,amazon.dress]},
     {n:3,title:'A Woman I Once Knew',items:[amazon.carnelian]},
     {n:4,title:"The Taster's Cup",items:[amazon.kohl]},
-    {n:5,title:'He Knew',items:[amazon.lotus]}
+    {n:5,title:'He Knew',items:[amazon.lotus]},
+    {n:6,title:'The Birthmark',items:[amazon.lotusPendant]},
+    {n:7,title:'The Trade',items:[amazon.papyrus]},
+    {n:8,title:'The Veil',items:[amazon.headpiece,amazon.veil]},
+    {n:9,title:'The Oracle',items:[amazon.ring,amazon.incense]}
   ],
   /* Gift guide */
-  jewellery:[amazon.horus,amazon.carnelian],
-  home:[amazon.sheets,amazon.lotus],
-  style:[amazon.dress,amazon.kohl],
+  jewellery:[amazon.horus,amazon.carnelian,amazon.lotusPendant,amazon.ring],
+  home:[amazon.sheets,amazon.lotus,amazon.incense,amazon.oilLamp,amazon.papyrus],
+  style:[amazon.dress,amazon.kohl,amazon.headpiece,amazon.veil],
   books:[
     {t:'Nefertiti by Michelle Moran',d:'Royal sisters, power and secrets',u:'',i:'book'},
     {t:'The Heretic Queen by Michelle Moran',d:'A forgotten princess fights for her place',u:'',i:'book'},
@@ -81,7 +98,7 @@ document.querySelectorAll('[data-episodes]').forEach(el=>{
 });
 document.querySelectorAll('[data-latest]').forEach(el=>{
   const eps=DATA[el.dataset.latest]||[];
-  const items=eps.slice().reverse().flatMap(e=>e.items).slice(0,+el.dataset.count||3);
+  const items=eps.slice().reverse().flatMap(e=>e.items).filter(it=>it.u).slice(0,+el.dataset.count||3);
   el.innerHTML=items.map(it=>card(it,'Shop')).join('');
 });
 }
