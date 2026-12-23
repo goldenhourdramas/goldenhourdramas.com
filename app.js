@@ -61,7 +61,7 @@ const DATA={
   style:[amazon.dress,amazon.kohl,amazon.bodyOil,amazon.hairClips,amazon.journal],
   books:[
     {t:'Nefertiti: Lady of Grace',d:'The real queen’s whole life story',u:'https://link.amazon/B05bt1RVR',i:'book'},
-    {t:'The Heretic Queen by Michelle Moran',d:'A forgotten princess fights for her place',u:'',i:'book'},
+    {t:'Rebel Queen by Michelle Moran',d:'India’s warrior queen of Jhansi',u:'https://link.amazon/B03j7xR7Z',i:'book'},
     {t:'Daughter of Egypt by Marie Benedict',d:'Women hiding who they are, changing history',u:'',i:'book'}
   ],
   /* Travel: paste Viator / GetYourGuide / TourRadar links into u */
