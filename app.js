@@ -39,7 +39,7 @@ const amazon={
   diffuser:{t:'Essential oil diffuser',d:'Fill your home with temple scents',u:'',i:'smoke'},
   candles:{t:'Flameless LED candles',d:'Palace lamplight, safe at home',u:'',i:'lamp'},
   pillowcase:{t:'Silk satin pillowcase',d:'Sleep like a princess',u:'',i:'bed'},
-  jewelCase:{t:'Travel jewellery case',d:'Keep your royal jewels safe on the road',u:'',i:'bag'}
+  jewelCase:{t:'Travel jewellery case',d:'Keep your royal jewels safe on the road',u:'https://link.amazon/B0h6PzEKB',i:'bag'}
 };
 
 const DATA={
