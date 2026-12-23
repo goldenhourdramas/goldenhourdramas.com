@@ -62,7 +62,7 @@ const DATA={
   books:[
     {t:'Nefertiti: Lady of Grace',d:'The real queen’s whole life story',u:'https://link.amazon/B05bt1RVR',i:'book'},
     {t:'Rebel Queen by Michelle Moran',d:'India’s warrior queen of Jhansi',u:'https://link.amazon/B03j7xR7Z',i:'book'},
-    {t:'Daughter of Egypt by Marie Benedict',d:'Women hiding who they are, changing history',u:'',i:'book'}
+    {t:'Marie Benedict historical fiction bundle',d:'Hidden women who changed history',u:'https://link.amazon/B07UMfVd2',i:'book'}
   ],
   /* Travel: paste Viator / GetYourGuide / TourRadar links into u */
   egypt:[
