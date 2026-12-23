@@ -36,7 +36,7 @@ const amazon={
   hairClips:{t:'Gold & pearl hair clips',d:'A bridal touch from The Veil',u:'',i:'crown'},
   bodyOil:{t:'Golden shimmer body oil',d:'The bride’s golden glow',u:'https://link.amazon/B00MHXcvs',i:'liner'},
   rings:{t:'Gold stacking rings set',d:'Inspired by the priest’s ring',u:'https://link.amazon/B07S5FXR8',i:'ring'},
-  diffuser:{t:'Essential oil diffuser',d:'Fill your home with temple scents',u:'',i:'smoke'},
+  diffuser:{t:'Essential oil diffuser',d:'Fill your home with temple scents',u:'https://link.amazon/B0g2MoQe9',i:'smoke'},
   candles:{t:'Flameless LED candles',d:'Palace lamplight, safe at home',u:'',i:'lamp'},
   pillowcase:{t:'Silk satin pillowcase',d:'Sleep like a princess',u:'',i:'bed'},
   jewelCase:{t:'Travel jewellery case',d:'Keep your royal jewels safe on the road',u:'https://link.amazon/B0h6PzEKB',i:'bag'}
