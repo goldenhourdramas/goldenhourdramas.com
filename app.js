@@ -60,7 +60,7 @@ const DATA={
   home:[amazon.sheets,amazon.pillowcase,amazon.lotus,amazon.candles,amazon.diffuser],
   style:[amazon.dress,amazon.kohl,amazon.bodyOil,amazon.hairClips,amazon.journal],
   books:[
-    {t:'Nefertiti by Michelle Moran',d:'Royal sisters, power and secrets',u:'',i:'book'},
+    {t:'Nefertiti: Lady of Grace',d:'The real queen’s whole life story',u:'https://link.amazon/B05bt1RVR',i:'book'},
     {t:'The Heretic Queen by Michelle Moran',d:'A forgotten princess fights for her place',u:'',i:'book'},
     {t:'Daughter of Egypt by Marie Benedict',d:'Women hiding who they are, changing history',u:'',i:'book'}
   ],
