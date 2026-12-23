@@ -246,3 +246,9 @@ details.faq p{color:var(--mute);margin-top:10px;max-width:70ch}
 .adsound{position:absolute;right:14px;bottom:14px;padding:10px 18px;border-radius:999px;border:1px solid rgba(246,220,160,.6);
   background:rgba(20,14,8,.72);color:#f6dca0;font:600 12px Cinzel,serif;letter-spacing:.14em;cursor:pointer;backdrop-filter:blur(4px)}
 .adsound:hover{background:rgba(226,176,86,.9);color:#1a130b}
+
+/* looping clips */
+.lazyvid{display:block;width:100%;object-fit:cover;background:#120d07}
+.flip .front .lazyvid{aspect-ratio:7/10;transition:transform .6s}
+.flip:hover .front .lazyvid{transform:scale(1.04)}
+.card.media .lazyvid{aspect-ratio:16/9}

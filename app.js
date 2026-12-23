@@ -115,3 +115,11 @@ document.querySelectorAll('.adwrap').forEach(w=>{
   });
   v.addEventListener('ended',()=>{v.muted=true;v.loop=true;v.play();b.innerHTML='&#128263; Tap for sound';});
 });
+
+(function(){
+  const vids=document.querySelectorAll('video.lazyvid');
+  const start=v=>{if(!v.src&&v.dataset.src){v.src=v.dataset.src;}const p=v.play();if(p&&p.catch)p.catch(()=>{});};
+  if(!('IntersectionObserver' in window)){vids.forEach(start);return;}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting)start(v);else if(!v.paused)v.pause();}),{rootMargin:'200px 0px'});
+  vids.forEach(v=>io.observe(v));
+})();
