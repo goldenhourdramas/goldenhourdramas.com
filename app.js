@@ -104,3 +104,14 @@ document.querySelectorAll('[data-latest]').forEach(el=>{
   el.innerHTML=items.map(it=>card(it,'Shop')).join('');
 });
 }
+document.querySelectorAll('.adwrap').forEach(w=>{
+  const v=w.querySelector('video'),b=w.querySelector('.adsound');
+  if(!v||!b)return;
+  b.addEventListener('click',()=>{
+    v.muted=!v.muted;
+    if(!v.muted){v.currentTime=0;v.loop=false;v.play();}
+    else{v.loop=true;}
+    b.innerHTML=v.muted?'&#128263; Tap for sound':'&#128264; Sound on';
+  });
+  v.addEventListener('ended',()=>{v.muted=true;v.loop=true;v.play();b.innerHTML='&#128263; Tap for sound';});
+});
